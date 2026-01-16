@@ -1,7 +1,6 @@
 import { RandomUserApiUser } from "@/types/user";
-import { UserDetails, UserWithWeather, WeatherInfo } from "../userSlice";
+import { UserDetails, UserWithWeather, WeatherInfo } from "../types";
 
-// Helper for empty WeatherInfo
 export function createEmptyWeather(): WeatherInfo {
     return {
         icon: null,
